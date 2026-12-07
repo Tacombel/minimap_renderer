@@ -12,6 +12,7 @@ REQUIRED = {
     "logic.artilleryDistCoeff",
 }
 # ConsumablesConstants.ConsumableIDsMap
+# 15.7+ ability IDs follow the mappings in In-dor/minimap_renderer.
 ability_type_to_id = {'tacticalTrigger2': 46, 'callFighters': 21, 'smokePlane': 52, 'goDeep': 33,
                       'weaponReloadBooster': 34, 'planeMinefield': 43, 'subsEnergyFreeze': 37, 'All': 55,
                       'planeSmokeGenerator': 42, 'submarineLocator': 41, 'trigger4': 16, 'trigger5': 17,
@@ -24,7 +25,10 @@ ability_type_to_id = {'tacticalTrigger2': 46, 'callFighters': 21, 'smokePlane': 
                       'buffsShift': 31, 'invisibilityExtraBuffConsumable': 40, 'regenerateHealth': 22, 'rls': 12,
                       'subsOxygenRegen': 23, 'circleWave': 32, 'affectedBuffAura': 39, 'fighter': 9, 'crashCrew': 0,
                       'Any': 54, 'hangarBoosters': 5, 'Special': 56, 'speedBoosters': 3, 'sonar': 10,
-                      'subsWaveGunBoost': 24, 'tacticalTrigger6': 50, 'depthCharges': 26}
+                      'subsWaveGunBoost': 24, 'tacticalTrigger6': 50, 'depthCharges': 26,
+                      'tacticalBuffGunBoost': 57, 'tacticalBuffAuxBoost': 58,
+                      'tacticalBuffHeal': 59, 'auxTorpBooster': 65,
+                      'tacticalBuffHealConsumableReload': 66}
 
 
 # https://gist.github.com/wonderbeyond/d293e7a2af1de4873f2d757edd580288
