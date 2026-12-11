@@ -133,6 +133,19 @@ def test_wows_15_11_0_resources_include_ship_used_by_supplied_replay():
     assert ships[3540989136]["index"] == "PZSB719"
 
 
+def test_wows_15_11_0_resources_include_pvsd010_health_bar_assets():
+    from renderer.resman import ResourceManager
+
+    resources = ResourceManager("15_11_0")
+    for filename in (
+        "PVSD010_h.png",
+        "PVSD010_h_bg.png",
+        "PVSD010_h_bgdead.png",
+    ):
+        image = resources.load_image(filename, path="ship_bars")
+        assert image.width > 0 and image.height > 0
+
+
 def test_58_ridge_new_map_has_manifest_and_assets():
     from importlib.resources import files
 
